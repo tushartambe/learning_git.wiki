@@ -1,1 +1,3 @@
-Welcome to the learning_git wiki!
+Welcome to the risk-techknights wiki!
+
+[[images/logo/techknightslogo.jpeg]]

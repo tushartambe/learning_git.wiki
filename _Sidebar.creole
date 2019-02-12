@@ -1,0 +1,7 @@
+**RISK**
+#[[Home|Home]]
+#[[How To Play|How-To-Play]]
+#[[Game Flow|Game-Flow]]
+#[[User Journey|User-Journey]]
+#[[Mockup|Mockup]]
+#[[Contributors|contributors]]
