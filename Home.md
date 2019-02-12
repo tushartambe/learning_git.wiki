@@ -1,5 +1,4 @@
 Welcome to the risk-techknights wiki!
 
-[[images/logo/techknightslogo.jpeg]]
 
-[[images/logo/techkinightslogo.jpeg | ALT TEXT]]
+[[images/logo/logo.jpeg | ALT TEXT]]
